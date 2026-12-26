@@ -1,0 +1,7 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+sqlalchemy>=2.0.36,<3
+pydantic>=2.9,<3
+pydantic-settings>=2.6,<3
+# Exact, because each version needs its own Chromium build (playwright install chromium).
+playwright==1.63.0

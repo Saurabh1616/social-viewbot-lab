@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | Longview (local mock)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/mock/static/mock.css">
+</head>
+<body class="watch" data-platform="video" data-video="$id" data-duration="$duration">
+<header><strong>Longview</strong><span data-status>Local mock platform</span></header>
+<main>
+  <article>
+    <div class="stage"><video src="$file" poster="$poster" muted playsinline preload="auto"></video></div>
+    <div class="controls">
+      <button class="icon" id="play-toggle" data-playing="false" aria-label="Play">
+        <svg class="is-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>
+        <svg class="is-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+      </button>
+      <input id="seek" type="range" min="0" max="$duration" step="0.1" value="0" aria-label="Seek">
+      <span id="time">0:00</span>
+      <button id="speed" aria-label="Playback speed">1×</button>
+    </div>
+    <div class="info meta">
+      <h1>$title</h1>
+      <div class="channel">
+        <img class="avatar" src="$poster" alt="">
+        <div><b>$creator</b><small>@$handle, $channel_videos on this mock channel</small></div>
+      </div>
+      <div class="description"><b><span id="views">$views</span> views</b>$description</div>
+    </div>
+  </article>
+  <aside><h2>More videos</h2>$related</aside>
+</main>
+<script src="/mock/static/tracker.js"></script>
+<script src="/mock/static/player.js"></script>
+</body>
+</html>

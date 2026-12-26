@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$title | Shortloop (local mock)</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/mock/static/mock.css">
+</head>
+<body class="reels" data-platform="reels" data-video="$id" data-duration="$duration">
+<main class="reel">
+  <div class="stage"><video src="$file" poster="$poster" muted loop playsinline preload="auto"></video></div>
+  <div class="shade"></div>
+  <div class="top"><strong>Shortloop</strong><span data-status>Local mock platform</span></div>
+  <nav aria-label="Reels">
+    <a id="previous" href="$previous" aria-label="Previous reel"><svg viewBox="0 0 24 24"><path d="m6 15 6-6 6 6"/></svg></a>
+    <a id="next" href="$next" aria-label="Next reel"><svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></a>
+  </nav>
+  <div class="bottom">
+    <div class="meta">
+      <p>@$handle</p>
+      <h1>$title</h1>
+      <p>$description</p>
+      <p><b id="views">$views</b> views</p>
+    </div>
+    <div class="controls">
+      <button class="icon" id="play-toggle" data-playing="false" aria-label="Play">
+        <svg class="is-play" viewBox="0 0 24 24"><path d="M7 4v16l13-8z"/></svg>
+        <svg class="is-pause" viewBox="0 0 24 24"><path d="M6 4h4v16H6zM14 4h4v16h-4z"/></svg>
+      </button>
+      <input id="seek" type="range" min="0" max="$duration" step="0.1" value="0" aria-label="Seek">
+      <span id="time">0:00</span>
+    </div>
+  </div>
+</main>
+<script src="/mock/static/tracker.js"></script>
+<script src="/mock/static/player.js"></script>
+</body>
+</html>
